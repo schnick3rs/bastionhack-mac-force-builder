@@ -6,7 +6,8 @@ import type {Force} from "~~/types/unit";
  * so an A4 landscape sheet holds 4 cards (2 per row, 2 rows).
  */
 
-export const INITIATIVE_CARDS_PER_SHEET = 4 // with back, 8 without
+// 4 with a back (front | back), 8 without
+export const INITIATIVE_CARDS_PER_SHEET = 4
 
 export interface InitiativeCard {
     id: string
